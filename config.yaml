@@ -1,20 +1,4 @@
-model_list:
-  - model_name: llama-4-maverick
-    litellm_params:
-      model: meta_llama/Llama-4-Maverick-17B-128E-Instruct-FP8
-      api_key: os.environ/LLAMA_API_KEY
-  - model_name: llama-4-scout
-    litellm_params:
-      model: meta_llama/Llama-4-Scout-17B-16E-Instruct-FP8
-      api_key: os.environ/LLAMA_API_KEY
-  - model_name: llama-3.3-70b
-    litellm_params:
-      model: meta_llama/Llama-3.3-70B-Instruct
-      api_key: os.environ/LLAMA_API_KEY
-  - model_name: llama-3.3-8b
-    litellm_params:
-      model: meta_llama/Llama-3.3-8B-Instruct
-      api_key: os.environ/LLAMA_API_KEY
+model_list: []
 
 general_settings:
   master_key: os.environ/LITELLM_MASTER_KEY
